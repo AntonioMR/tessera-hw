@@ -19,6 +19,8 @@ preflight:
       - 'layer_type'
       - 'gerber'
     note: '@NOTE@'
+    # The text box note needs PCB_TEXTBOX margins, which KiCad 8 does not have.
+    use_text_box_for_note: false
 
 ...
 definitions:
