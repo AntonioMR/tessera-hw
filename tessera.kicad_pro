@@ -306,7 +306,9 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      "multiple_net_names|2349500|1041400|84255cc7-f0f1-4146-a7a0-1f42252b0921|f79848ca-c2de-4994-bcc5-a0c506a16166|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/ed56c130-02f0-43fb-a607-5b51bfbda0fb|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/ed56c130-02f0-43fb-a607-5b51bfbda0fb|/f9e05184-c88b-4a88-ae9c-ab2bdb32be7c/c5103ceb-5325-4a84-a025-9638a412984e/ed56c130-02f0-43fb-a607-5b51bfbda0fb"
+    ],
     "meta": {
       "version": 0
     },

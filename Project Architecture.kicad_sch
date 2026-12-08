@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "Project Architecture")
-		(date "2026-10-26")
+		(date "2026-12-07")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
 	)
@@ -3201,7 +3201,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 106.68) (xy 194.31 106.68)
+			(xy 172.72 105.41) (xy 194.31 105.41)
 		)
 		(stroke
 			(width 0)
@@ -3591,7 +3591,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 116.84) (xy 194.31 116.84)
+			(xy 172.72 118.11) (xy 194.31 118.11)
 		)
 		(stroke
 			(width 0)
@@ -4121,6 +4121,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 115.57) (xy 194.31 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4870bed-2f87-486f-92c5-0020ec05a3ac")
+	)
+	(wire
+		(pts
 			(xy 314.96 170.18) (xy 314.96 190.5)
 		)
 		(stroke
@@ -4131,7 +4141,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 109.22) (xy 194.31 109.22)
+			(xy 172.72 107.95) (xy 194.31 107.95)
 		)
 		(stroke
 			(width 0)
@@ -4168,6 +4178,16 @@
 			(type default)
 		)
 		(uuid "dd4066bd-7a3e-4b8f-bbf2-47838f7c244a")
+	)
+	(wire
+		(pts
+			(xy 231.14 191.77) (xy 247.65 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd738a27-ed13-4b87-aa49-cd270e96e0a3")
 	)
 	(wire
 		(pts
@@ -4261,7 +4281,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 114.3) (xy 194.31 114.3)
+			(xy 172.72 113.03) (xy 194.31 113.03)
 		)
 		(stroke
 			(width 0)
@@ -5518,6 +5538,17 @@
 		)
 		(uuid "11a2f452-4a27-44c4-ad59-4aee93386919")
 	)
+	(label "BOOT_PB"
+		(at 247.65 189.23 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1f97d406-78b9-452b-840f-3b49083502d6")
+	)
 	(label "HW_VER_2"
 		(at 252.73 109.22 180)
 		(fields_autoplaced yes)
@@ -5563,7 +5594,7 @@
 		(uuid "3be93be4-5341-418e-b3ca-2ebca589b0e9")
 	)
 	(label "CHG_PG"
-		(at 172.72 106.68 0)
+		(at 172.72 105.41 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5595,6 +5626,17 @@
 		)
 		(uuid "4d13819a-4c42-4bfa-8eac-5a1840044186")
 	)
+	(label "BOOT_PB"
+		(at 172.72 115.57 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "52d5b1fa-d308-40c4-818f-6d2b9d6a5f48")
+	)
 	(label "USB_LED"
 		(at 175.26 186.69 0)
 		(fields_autoplaced yes)
@@ -5618,7 +5660,7 @@
 		(uuid "55cb9d82-b38f-4844-9c0b-3a0db1ee6e06")
 	)
 	(label "USR_PB"
-		(at 247.65 189.23 180)
+		(at 247.65 191.77 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5684,7 +5726,7 @@
 		(uuid "8134b7f6-f8d2-4f05-97c2-5cae9b3ff7f7")
 	)
 	(label "RST_PB"
-		(at 172.72 114.3 0)
+		(at 172.72 113.03 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5706,7 +5748,7 @@
 		(uuid "84c2b556-9108-4d78-bff0-98249f559550")
 	)
 	(label "USR_PB"
-		(at 172.72 116.84 0)
+		(at 172.72 118.11 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5849,7 +5891,7 @@
 		(uuid "c9c74a13-7584-4124-8d33-d8eaf5c46af8")
 	)
 	(label "CHG_STAT"
-		(at 172.72 109.22 0)
+		(at 172.72 107.95 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -17950,7 +17992,7 @@
 			(uuid "1e98043f-9ab6-484e-b566-d9de57478fa2")
 		)
 		(pin "USR_PB" output
-			(at 231.14 189.23 0)
+			(at 231.14 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18008,6 +18050,16 @@
 				(justify left)
 			)
 			(uuid "ce377e10-3bab-4f19-81c7-b56643190bb9")
+		)
+		(pin "BOOT_PB" output
+			(at 231.14 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "0ce477d9-52ce-4435-ab05-ae747472d774")
 		)
 		(instances
 			(project "tessera"
@@ -18373,7 +18425,7 @@
 			(uuid "d975224c-410d-401f-b62f-80530196f241")
 		)
 		(pin "USR_PB" input
-			(at 194.31 116.84 180)
+			(at 194.31 118.11 180)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18383,7 +18435,7 @@
 			(uuid "0bae118b-4efb-40f7-85d3-6ca304d47129")
 		)
 		(pin "RST_PB" input
-			(at 194.31 114.3 180)
+			(at 194.31 113.03 180)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18393,7 +18445,7 @@
 			(uuid "8c3de256-4a5d-40da-be77-bf29983c7af1")
 		)
 		(pin "CHG_PG" input
-			(at 194.31 106.68 180)
+			(at 194.31 105.41 180)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18403,7 +18455,7 @@
 			(uuid "244dcfe6-374b-4c20-992c-a98ade8d8e87")
 		)
 		(pin "CHG_STAT" input
-			(at 194.31 109.22 180)
+			(at 194.31 107.95 180)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18531,6 +18583,16 @@
 				(justify left)
 			)
 			(uuid "137e6673-9bb3-4df6-937f-16d4970b513c")
+		)
+		(pin "BOOT_PB" input
+			(at 194.31 115.57 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "d4aa690a-8e75-481f-8bbc-d8f6da06b778")
 		)
 		(instances
 			(project "tessera"

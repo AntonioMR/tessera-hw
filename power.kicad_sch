@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Power Supply")
-		(date "2026-10-26")
+		(date "2026-12-07")
 	)
 	(lib_symbols
 		(symbol "Capacitors/C0402_1uF_6.3V_±10%_X5R_1"

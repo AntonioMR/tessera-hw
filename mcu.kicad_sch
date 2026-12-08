@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "BLE MCU")
-		(date "2026-10-26")
+		(date "2026-12-07")
 	)
 	(lib_symbols
 		(symbol "catalog:Capacitors/C0402_100nF_16V_±10%_X7R"
@@ -5776,10 +5776,6 @@
 		(uuid "a29efc50-159a-4922-9a0a-4fbfd605883e")
 	)
 	(no_connect
-		(at 245.11 171.45)
-		(uuid "a4b4a7a2-0110-4d45-9e4a-fccb6103bdb1")
-	)
-	(no_connect
 		(at 323.85 128.27)
 		(uuid "dac9fd67-40e2-445b-84fb-84f7d5c40278")
 	)
@@ -6078,6 +6074,16 @@
 			(type default)
 		)
 		(uuid "5c5d2f56-0e19-404e-88b4-db060d905ea7")
+	)
+	(wire
+		(pts
+			(xy 232.41 171.45) (xy 245.11 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63bcc255-173b-4f28-9fcd-f3d7302b5dec")
 	)
 	(wire
 		(pts
@@ -7814,6 +7820,18 @@
 		)
 		(uuid "2f192eec-8f30-4c37-a0e6-1899cd88a33f")
 	)
+	(hierarchical_label "USR_PB"
+		(shape input)
+		(at 232.41 171.45 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "567c9ee7-58bb-4968-9bde-ca7461ed1ae0")
+	)
 	(hierarchical_label "SEC_RST"
 		(shape output)
 		(at 232.41 134.62 180)
@@ -7910,7 +7928,7 @@
 		)
 		(uuid "bf978fe2-9b46-4305-b51a-ce9f9c7f30d9")
 	)
-	(hierarchical_label "USR_PB"
+	(hierarchical_label "BOOT_PB"
 		(shape input)
 		(at 232.41 166.37 180)
 		(fields_autoplaced yes)
