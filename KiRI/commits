@@ -1,4 +1,4 @@
-_local_|2026-12-04|root|Local changes not committed|False|True
+_local_|2026-12-08|root|Local changes not committed|False|True
+4565bf8|2026-12-08|Antonio Morales|feat(hardware): add second user button and license|True|True
 fdcb2fb|2026-10-26|Antonio Morales|fix(hardware): mirror secure element power switch|True|True
 0342d82|2026-10-11|Antonio Morales|feat(hardware): route debug UART to J3 and add charger status pull-ups|True|True
-3b55a1f|2026-10-04|Antonio Morales|feat(hardware): add fiducial markers on bottom layer, add via stich and teardrops|True|True

@@ -15,6 +15,9 @@ TP13,/Project Architecture/RST_PB,Default,11.6050,38.2450,top,,TP,TestPoint_Pad_
 TP14,/Project Architecture/MCU/SWDCLK,Default,11.5900,42.3850,top,,TP,TestPoint_Pad_D1.0mm
 TP15,/Project Architecture/MCU/SWDO,Default,11.5600,40.3400,top,,TP,TestPoint_Pad_D1.0mm
 TP16,/Project Architecture/MCU/SWDIO,Default,11.5600,44.4950,top,,TP,TestPoint_Pad_D1.0mm
-TP17,/Project Architecture/RST_PB,Default,47.6850,73.9600,top,,TP,TestPoint_Pad_D1.0mm
-TP18,/Project Architecture/USR_PB,Default,47.7050,54.2650,top,,TP,TestPoint_Pad_D1.0mm
+TP17,/Project Architecture/RST_PB,Default,41.9000,67.1500,top,,TP,TestPoint_Pad_D1.0mm
+TP18,/Project Architecture/BOOT_PB,Default,41.9000,64.9750,top,,TP,TestPoint_Pad_D1.0mm
 TP19,/Project Architecture/NFC_INT,Default,47.1550,42.0400,top,,TP,TestPoint_Pad_D1.0mm
+TP20,/Project Architecture/USR_PB,Default,41.9000,59.0250,top,,TP,TestPoint_Pad_D1.0mm
+TP21,Net-(D2-K),Default,40.4600,72.5400,top,,TP,TestPoint_Pad_D1.0mm
+TP22,Net-(D3-K),Default,37.7300,74.9000,top,,TP,TestPoint_Pad_D1.0mm
